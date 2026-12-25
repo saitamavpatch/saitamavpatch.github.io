@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAITAMAV PATCH - Launcher dan patch PES 2018 untuk Android</title>
+<meta name="description" content="SAITAMAV PATCH oleh Saitama Gamestation: launcher Android dan paket tampilan untuk PES 2018. Keanggotaan dengan kode voucher, aktif di satu HP.">
+<link rel="icon" href="ikon.png">
+<style>
+  :root {
+    --halaman: #0b1b38; --panel: #10264a; --baris: #132c55; --garis: #24457a;
+    --aksen: #2ba8e0; --aksen-tua: #1767b8; --teks: #ffffff; --redup: #b4c6e2; --hijau: #6ee7a8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--halaman); color: var(--teks); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--aksen); }
+  .wadah { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header.atas { position: sticky; top: 0; z-index: 10; background: rgba(11,27,56,.94); border-bottom: 1px solid var(--garis); backdrop-filter: blur(6px); }
+  header.atas .wadah { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+  .merek { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .5px; color: var(--teks); text-decoration: none; }
+  .merek img { width: 32px; height: 32px; border-radius: 8px; }
+  nav a { color: var(--redup); text-decoration: none; margin-left: 18px; font-size: 15px; }
+  nav a:hover { color: var(--teks); }
+  @media (max-width: 760px) { nav .opsional { display: none; } }
+  .pahlawan { padding: 56px 20px 40px; text-align: center; }
+  .pahlawan img.logo { width: min(100%, 720px); height: auto; }
+  .pahlawan p.sub { color: var(--redup); font-size: 18px; max-width: 680px; margin: 18px auto 28px; }
+  .tombol { display: inline-block; padding: 13px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; border: 1px solid transparent; }
+  .tombol.utama { background: var(--aksen-tua); color: #fff; }
+  .tombol.utama:hover { background: var(--aksen); }
+  .tombol.kedua { border-color: var(--garis); color: var(--teks); background: var(--baris); margin-left: 10px; }
+  section { scroll-margin-top: 60px; padding: 48px 0; border-top: 1px solid rgba(36,69,122,.5); }
+  h2 { font-size: 28px; margin: 0 0 8px; }
+  p.pengantar { color: var(--redup); margin: 0 0 28px; max-width: 720px; }
+  .kisi { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .kartu { background: var(--panel); border: 1px solid var(--garis); border-radius: 16px; padding: 20px; }
+  .kartu h3 { margin: 0 0 6px; font-size: 18px; }
+  .kartu p { margin: 0; color: var(--redup); font-size: 15px; }
+  .galeri { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  .galeri img { width: 100%; border-radius: 14px; border: 1px solid var(--garis); display: block; aspect-ratio: 16/9; object-fit: cover; background: var(--baris); }
+  .harga { max-width: 460px; margin: 0 auto; text-align: center; border: 2px solid var(--aksen-tua); }
+  .label-promo { display: inline-block; background: #c81e2d; color: #fff; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px; letter-spacing: .5px; }
+  .coret { color: var(--redup); text-decoration: line-through; font-size: 20px; margin-top: 14px; }
+  .angka { font-size: 46px; font-weight: 900; line-height: 1.1; }
+  .harga ul { text-align: left; padding-left: 20px; color: var(--redup); margin: 18px 0 22px; }
+  .harga li { margin: 6px 0; }
+  .harga li b { color: var(--teks); }
+  ol.langkah { counter-reset: n; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ol.langkah li { counter-increment: n; background: var(--panel); border: 1px solid var(--garis); border-radius: 14px; padding: 16px 18px 16px 64px; position: relative; }
+  ol.langkah li::before { content: counter(n); position: absolute; left: 18px; top: 14px; width: 32px; height: 32px; border-radius: 50%; background: var(--aksen-tua); display: grid; place-items: center; font-weight: 800; }
+  ol.langkah li b { display: block; }
+  ol.langkah li span { color: var(--redup); font-size: 15px; }
+  details { background: var(--panel); border: 1px solid var(--garis); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p, details li { color: var(--redup); }
+  .dokumen h3 { margin: 22px 0 6px; font-size: 18px; }
+  .dokumen p, .dokumen li { color: var(--redup); font-size: 15px; }
+  .kontak { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  footer { padding: 28px 0 40px; color: var(--redup); font-size: 13px; border-top: 1px solid var(--garis); text-align: center; }
+  .sembunyi { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="atas">
+  <div class="wadah">
+    <a class="merek" href="#"><img src="ikon.png" alt="">SAITAMAV PATCH</a>
+    <nav>
+      <a href="#fitur" class="opsional">Fitur</a>
+      <a href="#harga">Harga</a>
+      <a href="#cara-beli" class="opsional">Cara beli</a>
+      <a href="#bantuan" class="opsional">Bantuan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="pahlawan wadah">
+    <img class="logo" src="logo.webp" alt="SAITAMAV PATCH - Modder PES 2018 XBOX Port Android" width="882" height="199">
+    <p class="sub">Launcher Android dan paket tampilan buatan Saitama Gamestation untuk PES 2018 versi port Xbox 360.
+      Menu, scoreboard, rumput dan adegan baru, main lancar 60 fps di HP.</p>
+    <a class="tombol utama" href="#harga">Lihat harga promo</a>
+    <a class="tombol kedua" href="#cara-beli">Cara beli</a>
+  </div>
+
+  <section id="fitur">
+    <div class="wadah">
+      <h2>Apa yang Anda dapat</h2>
+      <p class="pengantar">Satu keanggotaan untuk launcher SAITAMAV PATCH dan semua patch resmi yang dirilis di dalamnya.</p>
+      <div class="kisi">
+        <div class="kartu"><h3>Launcher khusus member</h3><p>Aplikasi Android dengan mesin libmain105 SaitamavPatch: pengaturan grafis, FPS, kontrol sentuh dan kontroler dalam satu tempat.</p></div>
+        <div class="kartu"><h3>Tampilan baru</h3><p>Menu, scoreboard, rumput dan adegan masuk pemain buatan SAITAMAV untuk musim 2026/2027.</p></div>
+        <div class="kartu"><h3>Lancar di HP</h3><p>Dioptimalkan untuk main beberapa laga berturut-turut: pengelolaan memori tekstur dan penurunan resolusi otomatis saat HP panas.</p></div>
+        <div class="kartu"><h3>Patch langsung dari aplikasi</h3><p>Patch resmi diunduh dari menu Unduhan di launcher, tanpa mencari link di luar.</p></div>
+        <div class="kartu"><h3>Aktivasi sekali, main offline</h3><p>Kode voucher aktif di satu HP. Launcher tetap bisa dibuka tanpa internet; cukup online sesekali.</p></div>
+        <div class="kartu"><h3>Ganti HP sendiri</h3><p>HP di-reset atau ganti HP? Pindahkan keanggotaan sendiri dari launcher, sekali tiap 30 hari.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeri" class="sembunyi">
+    <div class="wadah">
+      <h2>Tampilan</h2>
+      <p class="pengantar">Tangkapan layar dari HP member.</p>
+      <div class="galeri" id="daftar-galeri"></div>
+    </div>
+  </section>
+
+  <section id="harga">
+    <div class="wadah">
+      <h2 style="text-align:center">Harga keanggotaan</h2>
+      <p class="pengantar" style="text-align:center;margin-left:auto;margin-right:auto">Satu kode voucher untuk satu HP.</p>
+      <div class="kartu harga">
+        <span class="label-promo">HARGA PROMO</span>
+        <div class="coret">Rp250.000</div>
+        <div class="angka">Rp99.000</div>
+        <ul>
+          <li><b>1 kode voucher</b> untuk 1 HP Android</li>
+          <li>Akses launcher SAITAMAV PATCH dan patch resmi di menu Unduhan</li>
+          <li>Pindah HP sendiri, sekali tiap 30 hari</li>
+          <li>Bantuan lewat WhatsApp</li>
+        </ul>
+        <a class="tombol utama" id="tombol-beli" href="https://wa.me/6285718173055?text=Halo%20admin%2C%20saya%20mau%20beli%20voucher%20SAITAMAV%20PATCH">Beli lewat WhatsApp</a>
+        <p style="color:var(--redup);font-size:13px;margin:12px 0 0">Pembayaran QRIS (semua bank dan e-wallet).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cara-beli">
+    <div class="wadah">
+      <h2>Cara beli dan aktivasi</h2>
+      <p class="pengantar">Kode voucher langsung dipakai di launcher, tanpa akun atau kata sandi.</p>
+      <ol class="langkah">
+        <li><b>Hubungi admin dan bayar dengan QRIS</b><span>Sebutkan nama dan Gmail Anda, lalu bayar sesuai harga lewat QRIS.</span></li>
+        <li><b>Terima kode voucher</b><span>Bentuknya SAITA-XXXX-XXXX-XXXX. Simpan kode ini; dipakai lagi saat pindah HP.</span></li>
+        <li><b>Pasang launcher SAITAMAV PATCH</b><span>File APK dikirim admin bersama kode voucher.</span></li>
+        <li><b>Isi Nama, Gmail dan kode, lalu tekan Aktifkan</b><span>Kode terkunci ke HP Anda dan launcher langsung terbuka.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="bantuan">
+    <div class="wadah">
+      <h2>Pertanyaan umum</h2>
+      <details><summary>HP apa yang bisa dipakai?</summary>
+        <p>Android 9 ke atas dengan prosesor 64-bit. Semakin besar RAM, semakin lancar beberapa laga berturut-turut. Tanyakan admin bila ragu sebelum membeli.</p></details>
+      <details><summary>Apakah game PES 2018 termasuk?</summary>
+        <p>Tidak. SAITAMAV PATCH adalah launcher dan paket tampilan; file game PES 2018 disiapkan sendiri oleh pemain.</p></details>
+      <details><summary>Bisa dipakai di dua HP?</summary>
+        <p>Satu kode untuk satu HP. Untuk HP kedua, beli kode kedua.</p></details>
+      <details><summary>HP saya di-reset atau ganti HP</summary>
+        <p>Buka launcher, isi Gmail dan kode voucher yang dulu dipakai, lalu tekan Pindah HP. Bisa sekali tiap 30 hari; lebih cepat dari itu, hubungi admin.</p></details>
+      <details><summary>Apakah harus selalu online?</summary>
+        <p>Tidak. Cukup online sesekali (paling lama tiap 14 hari) supaya keanggotaan diperbarui otomatis.</p></details>
+    </div>
+  </section>
+
+  <section id="ketentuan" class="dokumen">
+    <div class="wadah">
+      <h2>Syarat dan ketentuan</h2>
+      <h3>1. Produk</h3>
+      <p>Yang dijual adalah keanggotaan berupa kode voucher untuk memakai launcher SAITAMAV PATCH dan patch resmi di dalamnya. Saitama Gamestation tidak menjual game PES 2018. SAITAMAV PATCH bukan produk resmi Konami.</p>
+      <h3>2. Pemakaian</h3>
+      <ul>
+        <li>Satu kode voucher berlaku untuk satu HP pada satu waktu.</li>
+        <li>Kode yang dibagikan, dijual ulang atau dipakai bergantian dapat dicabut tanpa pengembalian dana.</li>
+        <li>Membongkar, mengubah atau menyebarkan ulang APK launcher tidak diizinkan.</li>
+      </ul>
+      <h3>3. Masa berlaku</h3>
+      <p>Keanggotaan berlaku sesuai keterangan saat pembelian. Bila tidak disebutkan masa aktif, keanggotaan berlaku selama layanan SAITAMAV PATCH berjalan.</p>
+      <h3>4. Perubahan layanan</h3>
+      <p>Fitur dan isi patch dapat diperbarui sewaktu-waktu. Perubahan besar diumumkan lewat halaman Facebook dan WhatsApp SAITAMAV PATCH.</p>
+
+      <h2 id="pengembalian" style="margin-top:36px">Kebijakan pengembalian dana</h2>
+      <ul>
+        <li>Dana dikembalikan penuh bila kode voucher tidak bisa diaktifkan karena kesalahan dari pihak kami dan tidak dapat diperbaiki dalam 3 x 24 jam.</li>
+        <li>Permintaan diajukan paling lambat 7 hari setelah pembayaran, lewat WhatsApp admin dengan bukti pembayaran.</li>
+        <li>Kode yang sudah aktif dan dapat dipakai normal tidak dapat dikembalikan.</li>
+        <li>Pengembalian dana dikirim ke rekening atau e-wallet pembeli paling lambat 7 hari kerja setelah disetujui.</li>
+      </ul>
+
+      <h2 id="privasi" style="margin-top:36px">Kebijakan privasi</h2>
+      <p>Saat aktivasi kami menyimpan nama, alamat Gmail, kode voucher, versi launcher dan ID HP. ID HP adalah sidik acak yang dibuat dari pengenal aplikasi di HP (bukan nomor IMEI atau nomor telepon). Data dipakai hanya untuk mengaktifkan keanggotaan, mencegah penyalahgunaan kode dan memberi bantuan. Data disimpan di server Supabase dan tidak dijual atau dibagikan kepada pihak lain. Untuk menghapus data Anda, hubungi admin.</p>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wadah">
+      <h2>Kontak</h2>
+      <div class="kontak">
+        <div class="kartu"><h3>WhatsApp admin</h3><p><a href="https://wa.me/6285718173055">+62 857-1817-3055</a></p></div>
+        <div class="kartu"><h3>Email</h3><p><a href="mailto:trisismikoajim@gmail.com">trisismikoajim@gmail.com</a></p></div>
+        <div class="kartu" id="kartu-facebook"><h3>Facebook</h3><p><a id="link-facebook" href="#">SAITAMAV PATCH</a></p></div>
+        <div class="kartu"><h3>Pengelola</h3><p>Saitama Gamestation<br><span id="teks-nib"></span><span id="teks-kota"></span></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wadah">
+    © 2026 Saitama Gamestation · SAITAMAV PATCH<br>
+    PES dan Pro Evolution Soccer adalah merek dagang milik Konami. SAITAMAV PATCH adalah karya penggemar, bukan produk resmi Konami.
+  </div>
+</footer>
+
+<script>
+  // ==== ISI DI SINI (kosongkan bila belum ada; bagiannya otomatis disembunyikan) ====
+  var FACEBOOK = "";          // contoh: "https://www.facebook.com/saitamavpatch"
+  var NIB = "";               // contoh: "1234567890123"
+  var KOTA = "";              // contoh: "Jakarta"
+  var GAMBAR = [];            // contoh: ["gambar/1.jpg", "gambar/2.jpg", "gambar/3.jpg"]
+  // ==================================================================================
+
+  if (FACEBOOK) document.getElementById("link-facebook").href = FACEBOOK;
+  else document.getElementById("kartu-facebook").classList.add("sembunyi");
+  if (NIB) document.getElementById("teks-nib").textContent = "NIB " + NIB;
+  if (KOTA) document.getElementById("teks-kota").textContent = (NIB ? " · " : "") + KOTA;
+  if (GAMBAR.length) {
+    var g = document.getElementById("daftar-galeri");
+    GAMBAR.forEach(function (src) {
+      var img = document.createElement("img");
+      img.src = src; img.alt = "Tangkapan layar SAITAMAV PATCH"; img.loading = "lazy";
+      img.onerror = function () { img.remove(); };
+      g.appendChild(img);
+    });
+    document.getElementById("galeri").classList.remove("sembunyi");
+  }
+</script>
+</body>
+</html>
